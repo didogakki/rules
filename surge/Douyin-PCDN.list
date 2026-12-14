@@ -9,13 +9,19 @@ DOMAIN-SUFFIX,xycdn.com
 DOMAIN-SUFFIX,onethingpcs.com
 DOMAIN-SUFFIX,bsgslb.com
 DOMAIN-SUFFIX,pkoplink.com
+DOMAIN,dig.bdurl.net
+DOMAIN,httpdns.volces.com
+DOMAIN,httpdns.bytedance.com
+DOMAIN,httpdns.toutiao.com
+IP-CIDR,8.134.240.0/22,no-resolve
+IP-CIDR,180.184.1.1/32,no-resolve
+IP-CIDR,180.184.2.2/32,no-resolve
 AND,((DOMAIN-SUFFIX,douyinvod.com), (OR,((DOMAIN-KEYWORD,-mc-), (DOMAIN-KEYWORD,ncdn))))
 DOMAIN,v5-hl-mly-ov.zjcdn.com
-DOMAIN,p26.douyinpic.com
-DOMAIN,p26-sign.douyinpic.com
 DOMAIN,v5-reading-video-a.qznovelvod.com
 DOMAIN,v5-reading-video-b.qznovelvod.com
 DOMAIN,v5-ex-reading-video-a.qznovelvod.com
 DOMAIN,n98-v-iosreadingvideo.qznovelvod.com
-DOMAIN,v26-reading-videocdn302.qznovelvod.com
+AND,((OR,((DOMAIN-KEYWORD,p26), (DOMAIN-KEYWORD,v26))), (OR,((DOMAIN-SUFFIX,douyinpic.com), (DOMAIN-SUFFIX,ecombdimg.com), (DOMAIN-SUFFIX,byteimg.com), (DOMAIN-SUFFIX,fqnovelpic.com), (DOMAIN-SUFFIX,toutiaoimg.com), (DOMAIN-SUFFIX,pstatp.com), (DOMAIN-SUFFIX,ibytedtos.com), (DOMAIN-SUFFIX,qznovelvod.com), (DOMAIN-SUFFIX,douyinvod.com))))
+AND,((OR,((DOMAIN-SUFFIX,douyinpic.com), (DOMAIN-SUFFIX,ecombdimg.com), (DOMAIN-SUFFIX,byteimg.com), (DOMAIN-SUFFIX,fqnovelpic.com), (DOMAIN-SUFFIX,toutiaoimg.com), (DOMAIN-SUFFIX,pstatp.com), (DOMAIN-SUFFIX,ibytedtos.com), (DOMAIN-SUFFIX,qznovelvod.com))), (OR,((IP-CIDR,39.128.0.0/12), (IP-ASN,9808), (IP-ASN,56040), (IP-ASN,56046), (IP-ASN,56048))))
 AND,((OR,((DOMAIN-SUFFIX,douyinvod.com), (DOMAIN-SUFFIX,douyincdn.com))), (GEOIP,CN))
