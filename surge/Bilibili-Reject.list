@@ -1,0 +1,12 @@
+DOMAIN-SUFFIX,solseed.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN-SUFFIX,p2p.bilivideo.com
+DOMAIN-KEYWORD,mcdn.bilivideo
+AND,((PROTOCOL,UDP), (DEST-PORT,3478), (GEOIP,CN))
+AND,((URL-REGEX,^http://[^/]+/upgcxcode/[^?#]+\.m4s\?), (URL-REGEX,[?&]os=cosovbv(?:&|$)), (URL-REGEX,"[?&]orderid=0,[1-9]"))
+URL-REGEX,^https?://[^/]+/191607/(?:resolve|d|sign_d)(?:\?|$)
+AND,((OR,((IP-CIDR,8.8.8.8/32,no-resolve), (IP-CIDR,8.8.4.4/32,no-resolve))), (OR,((DEST-PORT,443), (DEST-PORT,853))))
+DOMAIN,cm.bilibili.com
+DOMAIN-SUFFIX,dataflow.biliapi.com
+DOMAIN-SUFFIX,dataflow.bilibili.com

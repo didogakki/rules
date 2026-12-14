@@ -12,6 +12,8 @@ RULE-SET,https://raw.githubusercontent.com/didogakki/rules/main/surge/Douyin-Dir
 | --- | --- |
 | Tello-ePDG | Wi-Fi Calling 网关，选择支持 UDP 的美国线路 |
 | PCDN-Reject | 通用预匹配拒绝，使用 REJECT,extended-matching |
+| Bilibili-Reject | B 站 P2P/MCDN、跨海 CN STUN、低速 cosovbv 自动切线、191607 HTTPDNS、内置 Google DoH 及裸 IP 广告埋点拦截 |
+| Bilibili-Direct | B 站流媒体、HTTPDNS、图床与接口直连（含 extended-matching，置于 Bilibili-Reject 之后） |
 | Douyin-PCDN | 抖音 PCDN / MCDN、限速黑洞节点及大陆 CN 视频/直播节点兜底拒绝 |
 | Douyin-UDP | 拒绝指定域名的 UDP 443（放行 zjcdn.com HTTP/3）和 ndcpp.com 的全部 UDP |
 | Douyin-Direct | 字节调度、HTTPDNS、长连接及 zjcdn.com 海外高速 CDN，放在广告过滤前 |
