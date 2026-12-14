@@ -1,2 +1,21 @@
 DOMAIN-SUFFIX,tianwenca.com
 DOMAIN-SUFFIX,qiezibenpao.com
+DOMAIN-SUFFIX,vegslb.com
+DOMAIN-SUFFIX,bdcgslb.com
+DOMAIN-SUFFIX,kuiniuca.com
+DOMAIN-SUFFIX,xinqiucc.com
+DOMAIN-SUFFIX,ndcpp.com
+DOMAIN-SUFFIX,xycdn.com
+DOMAIN-SUFFIX,onethingpcs.com
+DOMAIN-SUFFIX,bsgslb.com
+DOMAIN-SUFFIX,pkoplink.com
+AND,((DOMAIN-SUFFIX,douyinvod.com), (OR,((DOMAIN-KEYWORD,-mc-), (DOMAIN-KEYWORD,ncdn))))
+DOMAIN,v5-hl-mly-ov.zjcdn.com
+DOMAIN,p26.douyinpic.com
+DOMAIN,p26-sign.douyinpic.com
+DOMAIN,v5-reading-video-a.qznovelvod.com
+DOMAIN,v5-reading-video-b.qznovelvod.com
+DOMAIN,v5-ex-reading-video-a.qznovelvod.com
+DOMAIN,n98-v-iosreadingvideo.qznovelvod.com
+DOMAIN,v26-reading-videocdn302.qznovelvod.com
+AND,((OR,((DOMAIN-SUFFIX,douyinvod.com), (DOMAIN-SUFFIX,douyincdn.com))), (GEOIP,CN))

@@ -1,2 +1,2 @@
-AND,((PROTOCOL,UDP), (DEST-PORT,443), (OR,((DOMAIN-SUFFIX,douyincdn.com), (DOMAIN-SUFFIX,douyinvod.com), (DOMAIN-SUFFIX,zjcdn.com), (DOMAIN-SUFFIX,amemv.com), (DOMAIN-SUFFIX,snssdk.com), (DOMAIN-SUFFIX,zijieapi.com))))
+AND,((PROTOCOL,UDP), (DEST-PORT,443), (OR,((DOMAIN-SUFFIX,douyincdn.com), (DOMAIN-SUFFIX,douyinliving.com), (DOMAIN-SUFFIX,douyinvod.com), (DOMAIN-SUFFIX,amemv.com), (DOMAIN-SUFFIX,snssdk.com), (DOMAIN-SUFFIX,zijieapi.com))))
 AND,((PROTOCOL,UDP), (DOMAIN-SUFFIX,ndcpp.com))
