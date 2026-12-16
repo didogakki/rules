@@ -14,7 +14,7 @@ RULE-SET,https://raw.githubusercontent.com/didogakki/rules/main/surge/Douyin-Dir
 | PCDN-Reject | 通用预匹配拒绝，使用 `REJECT-NO-DROP,extended-matching` |
 | Bilibili-Reject | B 站 P2P/MCDN、跨海 CN STUN、低速 cosovbv 自动切线、191607 HTTPDNS、内置 Google DoH 及裸 IP 广告埋点拦截 |
 | Bilibili-Direct | B 站流媒体、图床与接口直连（含 `extended-matching`，置于 `Bilibili-Reject` 之后） |
-| Douyin-PCDN | 字节系 PCDN / MCDN、内置 HTTPDNS（防死节点裸 IP 直连）、全域名 `p26`/`v26` 与中国移动 CMNET（`AS9808`/`AS56040`/`39.128.0.0/12`）TLS 黑洞快速回退、大陆 CN 视频/直播节点兜底拒绝 |
+| Douyin-PCDN | 字节系 PCDN / MCDN、内置 HTTPDNS（防死节点裸 IP 直连）、全域名 `p26`/`v26` 与中国移动 CMNET（`AS9808`/`AS56040`/`39.128.0.0/12`）TLS 黑洞快速回退、大陆 CN 点播视频节点兜底拒绝 |
 | Douyin-UDP | 拒绝跨海大陆 `GEOIP,CN` 的全部 `UDP 443`（防跨境 QUIC 握手超时黑洞，放行海外高速 `zjcdn.com` 与海外图床 HTTP/3）及字节接口、`ndcpp.com` UDP |
 | Douyin-Direct | 字节调度、长连接及 `zjcdn.com` 海外高速 CDN，放在广告过滤前 |
 | Media-Direct | 字节系（抖音 / 番茄 / 头条 / 电商）与小红书（`xhscdn.com` / `rednotecdn.com`）全量流媒体、图床与接口直连，置于广告过滤后 |
