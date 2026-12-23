@@ -3,6 +3,11 @@ DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN-SUFFIX,mcdn.bilivideo.com
 DOMAIN-SUFFIX,p2p.bilivideo.com
 DOMAIN-KEYWORD,mcdn.bilivideo
+DOMAIN-SUFFIX,mountaintoys.cn
+DOMAIN-SUFFIX,nexusedgeio.com
+DOMAIN-SUFFIX,ahdohpiechei.com
+AND,((DOMAIN-SUFFIX,chat.bilibili.com), (DOMAIN-KEYWORD,p2p))
+DOMAIN,httpdns.bilivideo.com
 AND,((PROTOCOL,UDP), (DEST-PORT,3478), (GEOIP,CN))
 AND,((URL-REGEX,^http://[^/]+/upgcxcode/[^?#]+\.m4s\?), (URL-REGEX,[?&]os=cosovbv(?:&|$)), (URL-REGEX,"[?&]orderid=0,[1-9]"))
 URL-REGEX,^https?://[^/]+/191607/(?:resolve|d|sign_d)(?:\?|$)
