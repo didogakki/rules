@@ -17,7 +17,6 @@ IP-CIDR,8.134.240.0/22,no-resolve
 IP-CIDR,180.184.1.1/32,no-resolve
 IP-CIDR,180.184.2.2/32,no-resolve
 AND,((DOMAIN-SUFFIX,douyinvod.com), (OR,((DOMAIN-KEYWORD,-mc-), (DOMAIN-KEYWORD,ncdn))))
-DOMAIN,v5-hl-mly-ov.zjcdn.com
 DOMAIN,v5-reading-video-a.qznovelvod.com
 DOMAIN,v5-reading-video-b.qznovelvod.com
 DOMAIN,v5-ex-reading-video-a.qznovelvod.com
