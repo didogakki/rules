@@ -1,0 +1,6 @@
+# Tobuerma 视频项目（@jiamibuermabot WebApp）连接域名规则集
+# video.tobuerma.com —— /api/rpc、HTML、JS、guard.wasm
+# 1f4a664e56babb1612a49b179047f8cb.r2.cloudflarestorage.com —— segment_window 回的 R2 分片签名 URL
+# vcdn.tobuerma.com —— 封面（DOMAIN-SUFFIX,tobuerma.com 已覆盖）
+DOMAIN-SUFFIX,tobuerma.com
+DOMAIN,1f4a664e56babb1612a49b179047f8cb.r2.cloudflarestorage.com
