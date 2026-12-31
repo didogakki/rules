@@ -22,5 +22,5 @@ DOMAIN,v5-reading-video-b.qznovelvod.com
 DOMAIN,v5-ex-reading-video-a.qznovelvod.com
 DOMAIN,n98-v-iosreadingvideo.qznovelvod.com
 AND,((OR,((DOMAIN-KEYWORD,p26), (DOMAIN-KEYWORD,v26))), (OR,((DOMAIN-SUFFIX,douyinpic.com), (DOMAIN-SUFFIX,ecombdimg.com), (DOMAIN-SUFFIX,byteimg.com), (DOMAIN-SUFFIX,fqnovelpic.com), (DOMAIN-SUFFIX,toutiaoimg.com), (DOMAIN-SUFFIX,pstatp.com), (DOMAIN-SUFFIX,ibytedtos.com), (DOMAIN-SUFFIX,qznovelvod.com), (DOMAIN-SUFFIX,douyinvod.com))))
-AND,((OR,((DOMAIN-SUFFIX,douyinpic.com), (DOMAIN-SUFFIX,ecombdimg.com), (DOMAIN-SUFFIX,byteimg.com), (DOMAIN-SUFFIX,fqnovelpic.com), (DOMAIN-SUFFIX,toutiaoimg.com), (DOMAIN-SUFFIX,pstatp.com), (DOMAIN-SUFFIX,ibytedtos.com), (DOMAIN-SUFFIX,qznovelvod.com))), (OR,((IP-CIDR,39.128.0.0/12), (IP-ASN,9808), (IP-ASN,56040), (IP-ASN,56046), (IP-ASN,56048))))
-AND,((DOMAIN-SUFFIX,douyinvod.com), (GEOIP,CN))
+AND,((OR,((DOMAIN-SUFFIX,douyinpic.com), (DOMAIN-SUFFIX,ecombdimg.com), (DOMAIN-SUFFIX,byteimg.com), (DOMAIN-SUFFIX,fqnovelpic.com), (DOMAIN-SUFFIX,toutiaoimg.com), (DOMAIN-SUFFIX,pstatp.com), (DOMAIN-SUFFIX,ibytedtos.com), (DOMAIN-SUFFIX,qznovelvod.com))), (OR,((IP-CIDR,39.128.0.0/12), (IP-ASN,9808), (IP-ASN,24444), (IP-ASN,56040), (IP-ASN,56041), (IP-ASN,56046), (IP-ASN,56048), (IP-ASN,4538), (IP-ASN,4847), (IP-ASN,18245), (IP-ASN,24139), (IP-ASN,146838), (IP-ASN,63581), (IP-ASN,63621), (IP-ASN,63701))))
+AND,((OR,((DOMAIN-SUFFIX,douyinvod.com), (DOMAIN-SUFFIX,douyinpic.com))), (GEOIP,CN))
